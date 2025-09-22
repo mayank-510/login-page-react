@@ -1,0 +1,53 @@
+{
+    "info": {
+      "name": "Login API",
+      "_postman_id": "12345678-90ab-cdef-1234-567890abcdef",
+      "description": "Register and Login API testing for Node + MongoDB project",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+      {
+        "name": "Register User",
+        "request": {
+          "method": "POST",
+          "header": [
+            { "key": "Content-Type", "value": "application/json" }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n    \"name\": \"Mayank\",\n    \"email\": \"mayank@test.com\",\n    \"password\": \"123456\"\n}"
+          },
+          "url": {
+            "raw": "http://localhost:59755/register",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "59755",
+            "path": ["register"]
+          }
+        },
+        "response": []
+      },
+      {
+        "name": "Login User",
+        "request": {
+          "method": "POST",
+          "header": [
+            { "key": "Content-Type", "value": "application/json" }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n    \"email\": \"mayank@test.com\",\n    \"password\": \"123456\"\n}"
+          },
+          "url": {
+            "raw": "http://localhost:59755/login",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "59755",
+            "path": ["login"]
+          }
+        },
+        "response": []
+      }
+    ]
+  }
+  
